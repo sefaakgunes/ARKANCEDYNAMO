@@ -1,0 +1,1929 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamo Eğitimi | Sefa Akgüneş | Arkance Systems</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="presentation-container">
+        <div class="slides">
+            <!-- PHASE 1: GİRİŞ VE TANITIM -->
+            <section class="slide active" id="slide-1">
+                <div class="overlay"></div>
+                <div class="content">
+                    <img src="assets/arkance_logo.jpg" alt="Arkance Logo" class="logo">
+                    <h1 class="glitch" data-text="DYNAMO EĞİTİMİ">DYNAMO EĞİTİMİ</h1>
+                    <p class="subtitle">Görsel Programlama ve BIM Otomasyonu</p>
+                    <div class="meta-info">
+                        <span>Kurs Süresi: 12 Saat</span>
+                    </div>
+                    <div class="analogy-box"
+                        style="margin-top: 2rem; font-size: 0.85rem; max-width: 800px; margin-inline: auto;">
+                        <p><strong>Kursun Amacı:</strong> Katılımcıların görsel programlama dillerine aşinalığının
+                            kazandırılması, algoritma ve süreç tasarımı konusunda kendilerini geliştirmesi, Revit
+                            üzerinden modelleme ve BIM süreçleri adına daha parametrik çözümlere ulaştırılması
+                            hedeflenmektedir.</p>
+                    </div>
+                </div>
+                <div class="scroll-hint">Devam etmek için ok tuşlarını kullanın</div>
+            </section>
+
+            <section class="slide" id="slide-2">
+                <div class="overlay"></div>
+                <div class="content">
+                    <div class="about-container">
+                        <div class="profile-card">
+                            <div class="profile-image">
+                                <img src="assets/sefa_akgunes.jpg" alt="Sefa Akgüneş" class="profile-img">
+                            </div>
+                            <div class="profile-info">
+                                <h2 class="section-title">Eğitmen Hakkında</h2>
+                                <h3 class="name">Sefa AKGÜNEŞ</h3>
+                                <p class="role">Hesaplamalı Tasarım Uzmanı | BIM Otomasyon Uzmanı (API & SDK)</p>
+
+                                <div class="bio" style="text-align: left;">
+                                    <p><strong>7Dimensions</strong> bünyesinde Hesaplamalı Tasarım Uzmanı ve BIM
+                                        Otomasyon Uzmanı olarak görev almaktayım.</p>
+                                    <p>Karabük Üniversitesi İnşaat Mühendisliği bölümünden mezun oldum.</p>
+                                    <p>İTÜ BIM Uzmanlığı eğitimini tamamladım.</p>
+                                    <p>Halen Gazi Üniversitesi Veri Bilimi yüksek lisans programında öğrenimime devam
+                                        ediyorum.</p>
+
+                                    <p class="bio-subtitle"
+                                        style="margin-top: 1.5rem; font-weight: 700; color: var(--accent-color); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">
+                                        Yazılım & Otomasyon Ekosistemi</p>
+                                    <ul class="bio-list" style="font-size: 0.85rem; line-height: 1.6;">
+                                        <li><strong>3D Modelleme & Tasarım:</strong> Revit, AutoCAD, Navisworks,
+                                            Unity3D, Blender, Substance Painter</li>
+                                        <li><strong>Özel Yazılım & SDK Geliştirme:</strong> Revit, Civil 3D, AutoCAD ve
+                                            Dynamo platformları için C# ve Python dilleriyle; ileri seviye eklentiler,
+                                            Zero-Touch kütüphaneleri ve otomasyon araçları geliştiriyorum.</li>
+                                        <li><strong>Veri & Web Teknolojileri:</strong> Power BI, HTML, CSS, Google
+                                            Sheets / Drive API, AppSheet Uygulamaları</li>
+                                    </ul>
+
+                                    <div class="expertise"
+                                        style="margin-top: 1.5rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                                        <span class="tag">Civil 3D / AutoCAD / Revit API</span>
+                                        <span class="tag">Dynamo Automation</span>
+                                        <span class="tag">C# / .NET SDK</span>
+                                        <span class="tag">Data Science (Python)</span>
+                                        <span class="tag">Visual Scripting</span>
+                                    </div>
+
+                                    <div
+                                        style="display: flex; align-items: center; gap: 2rem; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem;">
+                                        <a href="mailto:sefaakgunes@7dimensions.eu"
+                                            style="display: flex; align-items: center; gap: 0.5rem; color: #fff; text-decoration: none; transition: 0.3s;"
+                                            onmouseover="this.style.color='var(--accent-color)'"
+                                            onmouseout="this.style.color='#fff'">
+                                            <span style="opacity: 0.7;">📧</span> sefaakgunes@7dimensions.eu
+                                        </a>
+                                        <a href="https://linkedin.com/in/sefaakgunes" target="_blank"
+                                            style="display: flex; align-items: center; gap: 0.5rem; color: #fff; text-decoration: none; transition: 0.3s;"
+                                            onmouseover="this.style.color='var(--accent-color)'"
+                                            onmouseout="this.style.color='#fff'">
+                                            <span style="opacity: 0.7;">🔗</span> linkedin.com/in/sefaakgunes
+                                        </a>
+                                        <a href="https://www.7dimensions.eu/" target="_blank"
+                                            style="margin-left: auto; background: rgba(0, 174, 239, 0.15); padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid rgba(0, 174, 239, 0.3); display: flex; align-items: center; gap: 0.8rem; text-decoration: none; transition: 0.3s;"
+                                            onmouseover="this.style.background='rgba(0, 174, 239, 0.25)'; this.style.borderColor='var(--accent-color)'"
+                                            onmouseout="this.style.background='rgba(0, 174, 239, 0.15)'; this.style.borderColor='rgba(0, 174, 239, 0.3)'">
+                                            <img src="assets/7dimensions_logo.png" alt="7D Logo"
+                                                style="height: 25px; width: auto;">
+                                            <span
+                                                style="font-size: 0.75rem; color: var(--accent-color); font-weight: 600;">7Dimensions</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-3">
+                <div class="content curriculum-section">
+                    <h2 class="section-title">Eğitim İçeriği</h2>
+                    <div class="curriculum-grid-extensive" style="grid-template-columns: repeat(2, 1fr); gap: 0.8rem;">
+                        <div class="curriculum-item-small" onclick="goToSlide(4)" </p>
+                        </div>
+                        <div class="curriculum-item-small" onclick="goToSlide(11)"  Kullanma</p>
+                        </div>
+                        <div class="curriculum-item-small" onclick="goToSlide(17)"  (Nodes, Wires...)</p>
+                        </div>
+                        <div class="curriculum-item-small" style="opacity:0.3"><span>4.</span>
+                            <p>Revit & Veri (Gelecek)</p>
+                        </div>
+                        <div class="tech-card"
+                            style="grid-column: span 2; font-size: 0.75rem; text-align: left; padding: 0.5rem; background: rgba(0,174,239,0.05);">
+                            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:0.5rem;">
+                                <div>4. Revit Elemanları & Familyler</div>
+                                <div>5. Revit Text Düzenleme</div>
+                                <div>6. Adaptive Components</div>
+                                <div>7. Revit & Excel Veri Transferi</div>
+                                <div>8. Mahaller (Rooms)</div>
+                                <div>9. Arazi Modeli</div>
+                                <div>10. Amorf Formlar</div>
+                                <div>11. Listeleri Anlama</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-4">
+                <div class="content">
+                    <h1 class="glitch" data-text="BÖLÜM 1">BÖLÜM 1</h1>
+                    <h2 class="section-title">Dynamo Temellerine Giriş</h2>
+                    <p class="subtitle">BIM Otomasyonu ve Görsel Programlama</p>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-5">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Dynamo Nedir ve Nasıl Çalışır?</h2>
+                    <div class="tech-card" style="text-align: left; padding: 1.5rem;">
+                        <p>Dynamo, Autodesk'in geliştirdiği görsel programlama ara yüzüne sahip bir yazılımdır. Revit
+                            gibi BIM yazılımlarıyla entegre çalışarak tasarım sürecini otomatikleştirme olanağı sağlar.
+                        </p>
+                        <p style="margin-top: 1rem;">Algoritmalar oluşturma ve tekrarlayan görevleri otomatikleştirme
+                            fırsatı sunar.</p>
+                    </div>
+                    <div class="tech-grid" style="margin-top: 1rem;">
+                        <div class="tech-card">
+                            <h3>📦 Sandbox</h3>
+                            <p>Bağımsız (Stand-alone) çalışan çekirdek motor.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>🔌 Plugin</h3>
+                            <p>Revit veya Civil 3D içinde çalışan sürüm.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-6">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Dynamo'nun Özellikleri</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="tech-card">
+                            <h3>🧩 Görsel Programlama</h3>
+                            <p>Kod yazmadan düğümlerle algoritma oluşturma.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>🏗️ Revit Entegrasyonu</h3>
+                            <p>Revit modellerini doğrudan manipüle etme.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>📏 Parametrik Tasarım</h3>
+                            <p>Değişikliklerin tüm modele yansıması.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>⚡ Otomasyon</h3>
+                            <p>Verimlilik artışı ve zaman kazanımı.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-7">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kullanım Alanları</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <h3>🚀 Tasarım Otomasyonu</h3>
+                            <p>Karmaşık geometrileri hızlı oluşturma.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>🔗 Koordinasyon</h3>
+                            <p>Disiplinler arası veri ve çakışma yönetimi.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>🌱 Sürdürülebilirlik</h3>
+                            <p>Enerji ve çevresel analiz algoritmaları.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-8">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Neden Kullanmalıyız?</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <h3>🚀 Hız</h3>
+                            <p>Saatleri saniyelere indirir.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>🎯 Hassasiyet</h3>
+                            <p>İnsan kaynaklı hataları eler.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>📐 Esneklik</h3>
+                            <p>Tasarımda sınırları kaldırır.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-9">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Çalışma Süreci (The Process)</h2>
+                    <div class="tech-card" style="text-align: left; padding: 1.5rem;">
+                        <p>Dynamo, elemanları birbirine bağlayarak <strong>özel algoritmalar</strong> oluşturan
+                            ilişkileri ve eylem dizilerini tanımladığımız bir süreçtir.</p>
+                        <p style="margin-top: 1rem;"><strong>Tek satır kod yazmadan</strong> gerçek zamanlı sonuçlar
+                            alabiliriz.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-10">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Başlatma (Launch)</h2>
+                    <div
+                        style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; margin-top: 2rem;">
+                        <div class="tech-card"
+                            style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; height: 100%;">
+                            <p><strong>Revit / Civil 3D > Manage > Dynamo</strong></p>
+                            <img src="assets/uploaded_image_1768309876637.png" alt="Dynamo Location"
+                                style="width: 100%; max-width: 500px; border-radius: 6px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                        </div>
+                        <div style="text-align: left;">
+                            <h3 style="color: var(--accent-color); margin-bottom: 1.5rem; font-size: 1.8rem;">Dynamo'yu
+                                Nasıl Başlatırız?</h3>
+                            <ul style="list-style: none; padding: 0; font-size: 1rem; line-height: 1.8;">
+                                <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                    <span
+                                        style="position: absolute; left: 0; color: var(--accent-color); font-weight: bold;">1.</span>
+                                    <strong>Revit</strong> veya <strong>Civil 3D</strong> programını açın
+                                </li>
+                                <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                    <span
+                                        style="position: absolute; left: 0; color: var(--accent-color); font-weight: bold;">2.</span>
+                                    Üst menüden <strong style="color: var(--accent-color);">Manage</strong> sekmesine
+                                    tıklayın
+                                </li>
+                                <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                    <span
+                                        style="position: absolute; left: 0; color: var(--accent-color); font-weight: bold;">3.</span>
+                                    <strong style="color: var(--accent-color);">Dynamo</strong> butonuna basarak arayüzü
+                                    başlatın
+                                </li>
+                                <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                                    <span
+                                        style="position: absolute; left: 0; color: var(--accent-color); font-weight: bold;">💡</span>
+                                    <em style="opacity: 0.9;">İlk açılışta birkaç saniye yükleme süresi olabilir</em>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-11">
+                <div class="content">
+                    <h1 class="glitch" data-text="BÖLÜM 2">BÖLÜM 2</h1>
+                    <h2 class="section-title">Dynamo Player Kullanma</h2>
+                    <p class="subtitle"></p>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-12">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Player Arayüzü</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.2fr 1fr;">
+                        <div class="tech-card" style="padding: 0; overflow: hidden;">
+                            <img src="assets/uploaded_image_1768307601207.png" alt="Player UI"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card">
+                            <h3 style="color:#FFC107">Hızlı Uygulama</h3>
+                            <p>Seçilen klasördeki tüm scriptler liste olarak görünür. "Run" butonu ile anında
+                                çalıştırılır.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-13">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Mutfak vs Restoran (Felsefe)</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <h3 style="color:var(--accent-color)">🛠️ Dynamo (Mutfak)</h3>
+                            <p>Algoritmanın kurgulandığı "Yazma" alanıdır. Uzmanlık gerektirir.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3 style="color:#FFC107">📲 Player (Restoran)</h3>
+                            <p>Sadece girdilerle yönetildiği "Sunum" alanıdır. Herkes kullanabilir.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-14">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Neler Yapılabilir?</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+                        <div class="tech-card">
+                            <h3>🔄 Batch İşlemler</h3>
+                            <p>Elemanlara tek tıkla hükmetme.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>📊 Veri Transferi</h3>
+                            <p>Revit-Excel arası anlık köprü.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>🔍 Audit (Denetim)</h3>
+                            <p>Model hatalarını raporlama.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>📐 Form Yönetimi</h3>
+                            <p>Basit sliderlar ile güncelleme.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>📋 Hata Önleme</h3>
+                            <p>Güvenli ve sınırlı girdi alanı.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>⚡ Hız</h3>
+                            <p>Scripti doğrudan çalıştırma.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-15">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Is Input / Is Output</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <h3>"Is Input" (Girdi)</h3>
+                            <p>Düğümde işaretlenirse Player'da kontrol kutusu olur.</p>
+                        </div>
+                        <div class="tech-card">
+                            <h3>"Is Output" (Çıktı)</h3>
+                            <p>İşlem sonucunu Player ekranında raporlar.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-16">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Verimli Çalışma Akışı</h2>
+                    <div class="tech-card" style="border-left: 10px solid #55B555;">
+                        <p>Uzman mutfakta hazırlar (Dynamo), kullanıcı restoranda servis alır (Player). Bu sayede hız ve
+                            kalite standardı sağlanır.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-17">
+                <div class="content">
+                    <h1 class="glitch" data-text="BÖLÜM 3">BÖLÜM 3</h1>
+                    <h2 class="section-title">Dynamo Arayüzünü Tanıma (Nodes, Wires, Library)</h2>
+                    <p class="subtitle">Çalışma Alanının Anatomisi</p>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-18">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Main Workspace</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                            <img src="assets/uploaded_image_0_1768311966201.png" alt="Workspace Elements"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:var(--accent-color)">Four Main Elements</h3>
+                            <p><strong>1. All Active Tabs:</strong> Açık olan Home ve Custom Node sekmeleri.</p>
+                            <p><strong>2. Preview Mode:</strong> Geometri ve Graph görünümü arasında geçiş.</p>
+                            <p><strong>3. Zoom/Pan Controls:</strong> Gezinme ve görüntüleme araçları.</p>
+                            <p><strong>4. Node in Workspace:</strong> Algoritmayı oluşturan aktif düğümler.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-19">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Active Tabs</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="tech-card" style="padding: 0; overflow: hidden;">
+                            <img src="assets/uploaded_image_1_1768311966201.png" alt="Active Tabs"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <p><strong>Home Workspace:</strong> Yeni bir dosya açıldığında varsayılan olarak açılan ana
+                                çalışma alanıdır. (Her pencerede sadece bir adet olabilir.)</p>
+                            <p style="margin-top: 1rem;"><strong>Custom Node Workspace:</strong> Özel düğümler
+                                oluşturmak için kullanılır. (Aynı anda birden fazla sekme açılabilir.)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-20">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Preview Mode (Görünüm Modları)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:var(--accent-color)">3 Geçiş Yöntemi</h3>
+                            <p><strong>a. Sağ Üst İkonlar:</strong> Graph Preview (Düğümler) ve 3D Preview (Geometri)
+                                arasında geçiş.</p>
+                            <p style="margin-top: 0.5rem;"><strong>b. Sağ Tık Menüsü:</strong> Boş alana sağ tıklayarak
+                                menü üzerinden geçiş.</p>
+                            <p style="margin-top: 0.5rem;"><strong>c. Kısayol:</strong> <span class="code-pill">Ctrl +
+                                    B</span></p>
+                        </div>
+                        <div class="tech-card"
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; padding: 0.5rem;">
+                            <img src="assets/uploaded_image_1_1768312179007.png" alt="Geometry View"
+                                style="width: 100%; border-radius: 4px;">
+                            <img src="assets/uploaded_image_0_1768312179007.png" alt="Node View"
+                                style="width: 100%; border-radius: 4px;">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-21">
+                <div class="content technical-slide" style="max-width: 1100px;">
+                    <h2 class="section-title">Zoom/Pan Controls (Navigasyon)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <!-- Graph Preview -->
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:var(--accent-color)">a. Graph Preview Mode</h3>
+                            <p><strong>İkonlar:</strong> Zoom to Fit, In/Out, Pan.</p>
+                            <p style="margin-top: 0.5rem;"><strong>Mouse:</strong></p>
+                            <ul style="padding-left: 1.2rem; margin-top: 0.3rem;">
+                                <li>Sol-Tık: Seçim.</li>
+                                <li>Sol-Tık + Sürükle: Çoklu seçim kutusu.</li>
+                                <li>Orta Tekerlek: Zoom In/Out.</li>
+                                <li>Orta-Tık + Sürükle: Pan (Gezinme).</li>
+                                <li><strong>Sağ-Tık:</strong> In-Canvas Search (Arama Menüsü).</li>
+                            </ul>
+                            <img src="assets/uploaded_image_1768312241369.png" alt="Search Menu"
+                                style="width: 100%; border-radius: 4px; margin-top: 0.5rem;">
+                        </div>
+                        <!-- 3D Preview -->
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:#00C1A9">b. 3D Preview Mode</h3>
+                            <p><strong>İkonlar:</strong> Zoom to Fit, In/Out, Pan, Orbit (Döndürme).</p>
+                            <p style="margin-top: 0.5rem;"><strong>Mouse:</strong></p>
+                            <ul style="padding-left: 1.2rem; margin-top: 0.3rem;">
+                                <li>Orta Tekerlek: Zoom In/Out.</li>
+                                <li>Orta-Tık + Sürükle: Pan.</li>
+                                <li><strong>Sağ-Tık + Sürükle:</strong> Orbit (3D Döndürme).</li>
+                            </ul>
+                            <div
+                                style="background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 6px; margin-top: 1.5rem; border: 1px dashed rgba(255,255,255,0.1);">
+                                <p style="font-weight: 600; color: #FFC107;">💡 İpucu:</p>
+                                <p>3D modunda gezinirken odak noktanızı kaybetmemek için seçili objeye Zoom to Fit
+                                    yapabilirsiniz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-22">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Node in Workspace (Düğüm Seçimi)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1.2fr;">
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:var(--accent-color)">Seçim Yöntemleri</h3>
+                            <p><strong>Tekil Seçim:</strong> Herhangi bir düğümü seçmek için üzerine Sol-Tık yapın.</p>
+                            <p style="margin-top: 1rem;"><strong>Çoklu Seçim:</strong> Canvas üzerinde boş bir alandan
+                                başlayarak tıklayıp sürükleyin ve bir seçim kutusu oluşturun.</p>
+                        </div>
+                        <div class="tech-card" style="padding: 0; overflow: hidden;">
+                            <img src="assets/uploaded_image_0_1768312304901.png" alt="Selection Box"
+                                style="width: 100%; display: block;">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-23">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Düğüm (Node) Anatomisi</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.2fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                            <img src="assets/uploaded_image_1768380232604.png" alt="Detailed Node Anatomy"
+                                style="width: 100%; border-radius: 4px;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:var(--accent-color)">Düğümü Oluşturan Parçalar</h3>
+                            <div style="margin-top: 1rem;">
+                                <p><strong>1. Name:</strong> Düğümün adı (Category.Name formatı).</p>
+                                <p style="margin-top: 0.8rem;"><strong>2. Main Body:</strong> Ana gövde. Sağ tık ile
+                                    genel ayarlara ulaşılır.</p>
+                                <p style="margin-top: 0.8rem;"><strong>3. Ports (In/Out):</strong> Kablo bağlantı
+                                    uçları. <strong>Port Label</strong> (Liman Etiketi) burada yer alır.</p>
+                                <p style="margin-top: 0.8rem;"><strong>4. Default Value:</strong> Giriş limanına sağ
+                                    tıklandığında <em>"Use Default Value"</em> seçeneği ile varsayılan değerler
+                                    yönetilebilir.</p>
+                                <p style="margin-top: 0.8rem;"><strong>5. Lacing Icon:</strong> Liste eşleme kurallarını
+                                    temsil eden görsel simge.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-24">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Watch 3D & İpucu (Tip)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 1rem; background: white; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <img src="assets/uploaded_image_1768313589333.png" alt="Watch 3D Example"
+                                style="width: 100%; border-radius: 4px;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#00AE6F">Visualizing Geometry</h3>
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(52, 152, 219, 0.1); border-left: 4px solid #3498db; padding: 1rem; border-radius: 4px;">
+                                <p>💡 <strong>Profesyonel İpucu:</strong></p>
+                                <p style="font-size: 0.85rem; margin-top: 0.5rem; line-height: 1.5;">Ayarlar
+                                    (Settings)
+                                    menüsünden <strong>Showing Background Preview</strong> seçeneğini kapatıp,
+                                    sadece
+                                    görmek istediğiniz geometrileri bir <strong>Watch 3D</strong> düğümüne
+                                    bağlayabilirsiniz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-25">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Yardım & Kaynaklar</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1.2fr;">
+                        <div class="tech-card" style="padding: 0; overflow: hidden;">
+                            <img src="assets/ui_help.png" alt="Help Menu" style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:var(--accent-color)">Öğrenme Araçları</h3>
+                            <p>Yardım menüsünden <strong>Dynamo Dictionary</strong> ve hazır
+                                <strong>Samples</strong>
+                                dosyalarına ulaşabilirsiniz.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-26">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kütüphane (Library)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.2fr 1fr; gap: 1.5rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                            <img src="assets/uploaded_image_1768312425132.png" alt="Dynamo Library UI"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:var(--accent-color)">Düğüm Hiyerarşisi</h3>
+                            <p>Kütüphane; kütüphaneler, kategoriler ve alt kategoriler şeklinde düzenlenmiştir.
+                            </p>
+
+                            <div style="margin-top: 1rem;">
+                                <p><strong>1. Temel Düğümler (Basic):</strong> Varsayılan kurulumla gelen 10 ana
+                                    kategori.</p>
+                                <p style="margin-top: 0.5rem;"><strong>2. Özel Düğümler (Custom):</strong> Sık
+                                    kullanılan rutinlerin veya özel grafiklerin saklandığı alan.</p>
+                                <p style="margin-top: 0.5rem;"><strong>3. Paket Yöneticisi (Packages):</strong>
+                                    Yayınlanmış özel düğüm koleksiyonları.</p>
+                            </div>
+
+                            <div
+                                style="background: rgba(0,174,239,0.1); padding: 0.8rem; border-radius: 6px; margin-top: 1rem; border-left: 4px solid var(--accent-color);">
+                                <p>💡 <strong>Hızlı Arama:</strong> Kütüphanenin en üstündeki arama çubuğu veya
+                                    Canvas üzerinde <strong>Sağ-Tık</strong> ile düğümlere anında ulaşılabilir.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-27">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Temel Kategoriler (Core)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:var(--accent-color)">Varsayılan 10 Kategori</h3>
+                            <ul style="line-height: 1.8; font-size: 0.9rem;">
+                                <li><strong>Dictionary:</strong> Anahtar-Değer eşlemeleri.</li>
+                                <li><strong>Display:</strong> Görselleştirme araçları.</li>
+                                <li><strong>Geometry:</strong> Nokta, Çizgi, Yüzey işlemleri.</li>
+                                <li><strong>Input:</strong> Veri giriş düğümleri.</li>
+                                <li><strong>List:</strong> Veri yönetimi ve listeleme.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#00C1A9">İşlem ve Mantık</h3>
+                            <ul style="line-height: 1.8; font-size: 0.9rem;">
+                                <li><strong>Math:</strong> Matematiksel fonksiyonlar.</li>
+                                <li><strong>Script:</strong> Python ve DesignScript.</li>
+                                <li><strong>String:</strong> Metin manipülasyonu.</li>
+                                <li><strong>Units:</strong> Birim dönüştürme.</li>
+                                <li><strong>ImportExport:</strong> Excel/Veri alışverişi.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-28">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kategori Hiyerarşisi (Hierarchy)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1.2fr; gap: 1.5rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                            <img src="assets/uploaded_image_1768312508243.png" alt="Library Hierarchy"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:var(--accent-color)">Düğüm Keşfi</h3>
+                            <p>Menüleri tıklayarak genişletmek, kütüphaneyi anlamanın en hızlı yoludur.</p>
+
+                            <div style="margin-top: 1rem; border-left: 3px solid #FFC107; padding-left: 1rem;">
+                                <p><strong>1. Library:</strong> Geometry</p>
+                                <p><strong>2. Category:</strong> Abstract</p>
+                                <p><strong>3. Subcategory:</strong> BoundingBox</p>
+                                <p><strong>4. Node:</strong> ByCorners</p>
+                            </div>
+
+                            <p style="margin-top: 1.5rem; color: #00C1A9; font-weight: 600;">💡 İpucu: Geometry
+                                menüsü en iyi keşif alanıdır.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-29">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Hızlı Arama (Quick Search)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1.5fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                            <img src="assets/uploaded_image_1768312787979.png" alt="Quick Search UI"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:var(--accent-color)">Düğüm Arama</h3>
+                            <p>Eğer eklemek istediğiniz düğümün adını biliyorsanız, arama alanına yazarak tüm
+                                eşleşen
+                                düğümleri listeleyebilirsiniz.</p>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 8px;">
+                                <p>✅ <strong>Ekleme Yöntemleri:</strong></p>
+                                <ul style="margin-top: 0.5rem; line-height: 1.8;">
+                                    <li>İstediğiniz düğüme tıklayarak Canvas'a ekleyebilirsiniz.</li>
+                                    <li>Vurgulanan düğümü doğrudan Canvas'ın ortasına eklemek için
+                                        <strong>Enter</strong> tuşuna basın.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-30">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Hiyerarşik Arama (Search by Hierarchy)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:var(--accent-color)">Noktalı Arama Mantığı</h3>
+                            <p>Düğüm adlarını sadece anahtar kelimelerle değil, aralarına <strong>nokta
+                                    (.)</strong>
+                                koyarak kütüphane hiyerarşisi ile de arayabilirsiniz.</p>
+
+                            <div
+                                style="margin-top: 1rem; font-size: 0.85rem; background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 8px;">
+                                <p><span class="code-pill">library.category.nodeName</span></p>
+                                <p style="margin-top: 0.5rem; opacity: 0.8;">Bu format hem kütüphanede hem de
+                                    <strong>Code Block</strong> içerisinde düğüm çağırmak için kullanılır.
+                                </p>
+                            </div>
+
+                            <p style="margin-top: 1rem; font-size: 0.85rem;">Hiyerarşi ne kadar detaylı
+                                yazılırsa
+                                sonuçlar o kadar spesifikleşir:</p>
+                        </div>
+                        <div class="tech-card"
+                            style="display: flex; flex-direction: column; gap: 0.5rem; padding: 0.5rem;">
+                            <div style="border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; overflow: hidden;">
+                                <img src="assets/uploaded_image_0_1768312938919.png" alt="Full Hierarchy Search"
+                                    style="width: 100%; display: block;">
+                            </div>
+                            <div style="border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; overflow: hidden;">
+                                <img src="assets/uploaded_image_1_1768312938919.png" alt="Category Search"
+                                    style="width: 100%; display: block;">
+                            </div>
+                            <div style="border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; overflow: hidden;">
+                                <img src="assets/uploaded_image_2_1768312938919.png" alt="Keyword Search"
+                                    style="width: 100%; display: block;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-31">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Benzer İsimli Düğümler (Naming)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="display: flex; flex-direction: column; gap: 1rem; padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 12px; align-items: center; justify-content: center;">
+                            <img src="assets/uploaded_image_1768313119446.png" alt="List Naming"
+                                style="width: 100%; max-width: 400px; border-radius: 4px;">
+                            <img src="assets/uploaded_image_1768313211375.png" alt="Point vs UV Naming"
+                                style="width: 100%; max-width: 400px; border-radius: 4px;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#FFC107">Kategori ve İsimlendirme</h3>
+                            <p>Düğüm seçerken sadece isme değil, ait olduğu kategoriye ve girdi tiplerine dikkat
+                                edin:
+                            </p>
+
+                            <ul style="margin-top: 1.5rem; line-height: 1.8;">
+                                <li><strong>Aynı İsim, Farklı Kategori:</strong> Örn:
+                                    <em>Point.ByCoordinates</em>
+                                    (3D
+                                    Nokta) ve <em>UV.ByCoordinates</em> (2D Yüzey Noktası) aynı isme sahiptir
+                                    ancak
+                                    farklı kütüphanelerden gelirler.
+                                </li>
+                                <li><strong>Format:</strong> Çoğu düğüm <strong>kategori.islem</strong>
+                                    formatını
+                                    korur.
+                                </li>
+                                <li>Girdi limanları (Ports), benzer isimli düğümleri ayırt etmeniz için en büyük
+                                    ipucudur.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-32">
+                <div class="content technical-slide">
+                    <h2 class="section-title">İsimlendirme İstisnaları (Exceptions)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                            <img src="assets/uploaded_image_1768313298796.png" alt="Naming Exceptions"
+                                style="width: 100%; border-radius: 4px;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#00C1A9">Format Dışı Gruplar</h3>
+                            <p>Tüm düğümler <em>kategori.islem</em> kuralına uymaz. Aşağıdaki gruplar genellikle
+                                doğrudan kendi isimleri ile anılırlar:</p>
+
+                            <ul style="margin-top: 1.5rem; line-height: 1.8; font-size: 0.9rem;">
+                                <li><strong>Core.Input:</strong> Boolean, Number Slider, String vb.</li>
+                                <li><strong>Core.View:</strong> Watch ve Watch 3D düğümleri.</li>
+                                <li><strong>Operators:</strong> +, -, %, < gibi matematiksel ve mantıksal
+                                        operatörler.</li>
+                                <li><strong>Built-in Functions:</strong> Doğrudan sistem fonksiyonları.</li>
+                            </ul>
+
+                            <p style="margin-top: 1rem; font-style: italic; opacity: 0.8; font-size: 0.8rem;">Bu
+                                düğümler kütüphanede de "kısa isimleri" ile daha kolay bulunabilirler.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-33">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Detaylı Bilgi (Tool Tip)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 1.5rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                            <img src="assets/uploaded_image_1768312729001.png" alt="Node Tooltip Annotated"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:#FFC107">Node Metadata</h3>
+                            <p>Kütüphanede mouse ile beklendiğinde açılan <strong>Tool Tip</strong> penceresi kritik
+                                bilgiler sunar:</p>
+                            <div
+                                style="margin-top: 1rem; border-left: 3px solid var(--accent-color); padding-left: 1rem;">
+                                <p><strong>1. Description:</strong> Düğümün işlevsel açıklaması.</p>
+                                <p style="margin-top: 0.5rem;"><strong>2. Icon:</strong> Görsel kimlik.</p>
+                                <p style="margin-top: 0.5rem;"><strong>3. Data Type:</strong> Girdi ve çıktı
+                                    limanlarında beklenen <strong>Veri Tipi</strong> (Number, String, Geometry vb.).</p>
+                                <p style="margin-top: 0.5rem;"><strong>4. Port Label:</strong> Limanın özel adı ve veri
+                                    yapısı (Örn: <code class="code-pill">x: double</code>).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-34">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kablo Oluşturma (Creating Wires)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381299960.png" alt="Creating Wire Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:var(--accent-color)">Etkileşimli Bağlantı</h3>
+                            <p>Bir limana sol tıklayıp ardından başka bir düğümün limanına tıklayarak bir kablo
+                                oluşturun.</p>
+
+                            <div style="margin-top: 1.5rem; display: grid; gap: 1rem;">
+                                <p><strong>Görsel Geri Bildirim:</strong> Bağlantı süresince kablo
+                                    <strong>kesikli
+                                        (dashed)</strong> görünür, bağlantı kurulduğunda sürekli çizgiye
+                                    dönüşür.
+                                </p>
+                                <p><strong>Bağımsız Sıralama:</strong> Veri her zaman çıktıdan girdiye (sağdan
+                                    sola)
+                                    akar; ancak kabloyu her iki yönde (önce çıktıya veya önce girdiye
+                                    tıklayarak)
+                                    oluşturabilirsiniz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-35">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kablo Silme (Removing Wires)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381421071.png" alt="Removing Wire Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:#e74c3c">Bağlantıyı Koparma</h3>
+                            <p>Bir kabloyu tamamen silmek için düzenleme adımlarını takip edip boşluğa
+                                tıklamanız
+                                yeterlidir.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>Adım 1:</strong> Girdi limanına tıklayarak kabloyu yerinden çıkarın
+                                    (pull
+                                    away).</p>
+                                <p style="margin-top: 1rem;"><strong>Adım 2:</strong> Kablo elinizdeyken
+                                    (kesikli
+                                    görünümde) çalışma alanında <strong>boş bir yere sol tıklayın</strong>.</p>
+                            </div>
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(231, 76, 60, 0.1); border-left: 4px solid #e74c3c; padding: 0.8rem;">
+                                💡 Kabloyu boşluğa bıraktığınızda bağlantı yok edilir.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-36">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Çoklu Kablo Bağlantısı (Reconnecting Multiple Wires)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381636640.png" alt="Reconnecting Multiple Wires Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:var(--accent-color)">Hızlı Re-Link (Shift Shortcut)</h3>
+                            <p>Bir çıktı limanına bağlı olan birden fazla kabloyu aynı anda başka bir limana
+                                taşımak
+                                için <strong>Shift + Sol Tık</strong> kombinasyonunu kullanabilirsiniz.</p>
+
+                            <div style="margin-top: 1.5rem; display: grid; gap: 1rem;">
+                                <p><strong>Nasıl Yapılır?</strong> Çıktı portuna Shift tuşuyla birlikte
+                                    tıklayın. Tüm
+                                    bağlı kablolar "loose" (boşta) hale gelecektir.</p>
+                                <p><strong>Faydası:</strong> Karmaşık algoritmalarda veri kaynağını (Örn: Bir
+                                    sayı
+                                    sürgüsünden başka bir sayıya) tek hamlede değiştirmeyi sağlar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-37">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kablo Çoğaltma (Duplicate Wires)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381690392.png" alt="Duplicate Wires Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:#FFC107">Kopya Bağlantı (Ctrl Shortcut)</h3>
+                            <p>Mevcut bir bağlantıyı bozmadan, aynı veriyi başka bir girişe daha iletmek için
+                                <strong>Ctrl + Sol Tık</strong> kullanabilirsiniz.
+                            </p>
+
+                            <div style="margin-top: 1.5rem; display: grid; gap: 1rem;">
+                                <p><strong>Nasıl Yapılır?</strong> Halihazırda bağlı olan bir <strong>girdi
+                                        portuna</strong> Ctrl tuşuyla birlikte tıklayın.</p>
+                                <p><strong>Sonuç:</strong> Mevcut kablo yerinde kalırken, aynı çıkıştan gelen
+                                    yeni bir
+                                    kablo "loose" olarak elinize gelir. Bunu başka bir girişe bağlayabilirsiniz.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-38">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kablo Görünümü (Highlighting)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381769390.png" alt="Wire Highlighting Diagram"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:var(--accent-color)">Görsel Geri Bildirim</h3>
+                            <p>Kabloların rengi, seçili olan düğümlere göre dinamik olarak değişir.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>1. Kablo Vurgusu (Aqua):</strong> Bir düğüm seçildiğinde, ona bağlı
+                                    olan tüm
+                                    kablolar düğüm ile ayn <strong>turkuaz (aqua)</strong> rengi alır. Bu,
+                                    karmaşık
+                                    grafiklerde akışı izlemeyi kolaylaştırır.</p>
+                                <p style="margin-top: 1rem;"><strong>2. Varsayılan Kablo (Gray):</strong> Normal
+                                    durumlarda tüm kablolar <strong>gri</strong> renkte render edilir.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-39">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Kabloları Gizleme (Hide Wires)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381846492.png" alt="Hide Wires Menu"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:#e74c3c">Çalışma Alanı Temizliği</h3>
+                            <p>Görsel kalabalığı azaltmak için kabloları varsayılan olarak gizleyebilirsiniz.
+                            </p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>Nasıl Yapılır?</strong> Üst menüden <strong>View >
+                                        Connectors</strong> yolunu
+                                    izleyin ve <strong>Show Connectors</strong> seçeneğindeki işareti kaldırın.
+                                </p>
+                                <p style="margin-top: 1rem;"><strong>Sonuç:</strong> Kablolar normalde görünmez
+                                    olur.
+                                    Sadece bir düğümü seçtiğinizde, ona bağlı kablolar hafif turkuaz (aqua)
+                                    renginde
+                                    parlayarak görünür hale gelir.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-40">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Münferit Kablo Gizleme (Individual Hiding)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381914639.png" alt="Hide Selection Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:#FFC107">Seçili Kablolara Müdahale</h3>
+                            <p>Tüm kabloları gizlemek yerine sadece belirli, görsel karmaşa yaratan kabloları
+                                gizleyebilirsiniz.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>Nasıl Yapılır?</strong> Bir düğümün <strong>Çıktı (Output)</strong>
+                                    portuna
+                                    sağ tıklayın ve <strong>Hide Wires</strong> (veya Show Wires) seçeneğini
+                                    seçin.</p>
+                                <p style="margin-top: 1rem;"><strong>Kullanım Senaryosu:</strong> Çok uzak
+                                    noktalara
+                                    giden ve ekranı boydan boya kesen kabloları gizleyerek daha toplu bir grafik
+                                    elde
+                                    edebilirsiniz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-41">
+                <div class="content">
+                    <h2 class="section-title">Temel Düğümler ve Kavramlar</h2>
+                    <p class="subtitle" style="max-width: 800px; margin-left: auto; margin-right: auto;">Dynamo
+                        Kütüphanesi'ndeki temel düğümleri ve görsel programlama mantığının dört ana sütununu
+                        tanıyın.
+                    </p>
+
+                    <div class="tech-grid"
+                        style="grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 2rem;">
+                        <div class="tech-card" style="text-align: left; padding: 1.5rem;">
+                            <h3 style="color:var(--accent-color); margin-bottom: 0.5rem;">📐 Geometri (Geometry)
+                            </h3>
+                            <p style="font-size: 0.85rem; line-height: 1.5; opacity: 0.9;">Computational
+                                Design'ın
+                                temeli olan geometrik elemanlarla çalışma. Primitiflerden karmaşık formlara
+                                uzanan
+                                oluşturma yöntemleri.</p>
+                        </div>
+                        <div class="tech-card" style="text-align: left; padding: 1.5rem;">
+                            <h3 style="color:#00AE6F; margin-bottom: 0.5rem;">📦 Veri, Matematik ve Mantık</h3>
+                            <p style="font-size: 0.85rem; line-height: 1.5; opacity: 0.9;">Dijital tasarımın
+                                yapı
+                                taşları olan veri tiplerini anlamak. Formülleri ve mantıksal sorguları (IF/OR)
+                                iş
+                                akışına dahil etmek.</p>
+                        </div>
+                        <div class="tech-card" style="text-align: left; padding: 1.5rem;">
+                            <h3 style="color:#FFC107; margin-bottom: 0.5rem;">📑 Listelerle Tasarım (Lists)</h3>
+                            <p style="font-size: 0.85rem; line-height: 1.5; opacity: 0.9;">Veri yapılarını
+                                koordine etme
+                                ve yönetme. Büyük veri setlerini hiyerarşik olarak düzenleme ve toplu işlemler
+                                yapma.
+                            </p>
+                        </div>
+                        <div class="tech-card" style="text-align: left; padding: 1.5rem;">
+                            <h3 style="color:#3498db; margin-bottom: 0.5rem;">🔍 Sözlükler (Dictionaries)</h3>
+                            <p style="font-size: 0.85rem; line-height: 1.5; opacity: 0.9;">Anahtar-Değer
+                                (Key-Value)
+                                mantığı ile veri arama. Karmaşık sonuçlar içerisinden spesifik bilgilere hızlıca
+                                ulaşma.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-42">
+                <div class="content">
+                    <h2 class="section-title">Sık Kullanılan Düğümler</h2>
+                    <p class="subtitle">En Temel Araç Kitiniz</p>
+                    <div class="tech-grid" style="grid-template-columns: repeat(3, 1fr); margin-top: 2rem;">
+                        <div class="tech-card">Parametreler (Input)</div>
+                        <div class="tech-card">Gözlem (Watch)</div>
+                        <div class="tech-card">Kısayollar (Code Block)</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-43">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Girdi Düğümleri (Input Nodes)</h2>
+                    <p style="margin-bottom: 1rem;">Programın parametrelerini belirlemek için kullanılan temel
+                        giriş
+                        araçları ve sistem kontrol düğümleri.</p>
+                    <div class="tech-card" style="padding: 10px; background: white; border-radius: 8px;">
+                        <img src="assets/uploaded_image_1768385251138.png" alt="Detailed Input Nodes Reference"
+                            style="width: 100%; display: block; border-radius: 4px;">
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-44">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Matematiksel Operatörler</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1.5fr; gap: 2rem; align-items: start;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #2a2a2a; max-height: 60vh;">
+                            <img src="assets/uploaded_image_1768469971224.png" alt="Math Operators Library"
+                                style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; padding: 1.5rem;">
+                            <h3 style="color:#FFC107; margin-bottom: 1rem;">Library > Math > Operators</h3>
+                            <div style="font-size: 0.9rem; line-height: 1.6;">
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                    <div>
+                                        <p style="margin-bottom: 0.5rem; color: #aaa;"><strong>Aritmetik:</strong></p>
+                                        <ul style="list-style: none; padding: 0;">
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">+</code>
+                                                Toplama</li>
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">-</code>
+                                                Çıkarma</li>
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">*</code>
+                                                Çarpma</li>
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">/</code>
+                                                Bölme</li>
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">%</code>
+                                                Mod (Kalan)</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <p style="margin-bottom: 0.5rem; color: #aaa;"><strong>Karşılaştırma:</strong>
+                                        </p>
+                                        <ul style="list-style: none; padding: 0;">
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">&lt;</code>
+                                                Küçüktür</li>
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">&gt;</code>
+                                                Büyüktür</li>
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">==</code>
+                                                Eşittir</li>
+                                            <li><code
+                                                    style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 3px;">!=</code>
+                                                Eşit Değil</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div
+                                    style="margin-top: 1.5rem; background: rgba(255, 193, 7, 0.1); border-left: 4px solid #FFC107; padding: 1rem; border-radius: 4px;">
+                                    <p style="font-size: 0.8rem;">💡 <strong>İpucu:</strong> Bu operatörler, parametrik
+                                        tasarımın kalbidir. Sayısal verileri mantıksal kararlara dönüştürürler!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-45">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Çalıştırma Modları (Execution)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1.2fr;">
+                        <div class="tech-card" style="padding: 0; overflow: hidden;">
+                            <img src="assets/ui_runbar.png" alt="Run Bar" style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#00C1A9">Run Settings</h3>
+                            <p><strong>Manual:</strong> Değişiklik sonrası "Run" butonuna basılması gerekir.</p>
+                            <p><strong>Automatic:</strong> Herhangi bir değişiklikte algoritma anında çalışır.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-46">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Senaryo 1: Dans Eden Gökdelen (Part 1)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.2fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#FFC107">Adım 1: Temeli ve Katları Oluşturun</h3>
+                            <div style="font-size: 0.85rem; line-height: 1.6; margin-top: 1rem;">
+                                <p>1. <strong>Rectangle.ByWidthLength</strong> çağırın.</p>
+                                <p>2. <strong>Integer Slider</strong> ekleyerek Width/Length girişlerine bağlayın (10
+                                    yapın).</p>
+                                <p>3. <strong>Number Range</strong> ile kat yüksekliklerini belirleyin:</p>
+                                <ul style="margin-left: 1.5rem;">
+                                    <li>Start: 0, End: 100, Step: 4</li>
+                                </ul>
+                                <p>4. <strong>Point.ByCoordinates</strong> düğümünün <strong>Z</strong> girişine bu
+                                    listeyi bağlayın.</p>
+                                <p>5. Bu noktaları yeni bir <strong>CoordinateSystem.ByOrigin</strong> düğümüne takın.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="tech-card"
+                            style="background: rgba(255,193,7,0.05); border: 1px dashed #FFC107; display: flex; align-items: center; justify-content: center; font-style: italic;">
+                            <p>Kazanım: Listeler ve düzlemler arası veri akışını kavrayacaksınız.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-47">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Senaryo 1: Dans Eden Gökdelen (Part 2)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1.2fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="background: #222; display: flex; align-items: center; justify-content: center;">
+                            <p style="color: grey; font-size: 0.8rem;">[Dönen Dikdörtgenler Görseli]</p>
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#FFC107">Adım 2: Burgu ve Katı Model</h3>
+                            <div style="font-size: 0.85rem; line-height: 1.6; margin-top: 1rem;">
+                                <p>1. <strong>Geometry.Rotate</strong> düğümünü ekleyin.</p>
+                                <p>2. <strong>Degrees:</strong> İçin <strong>Math.RemapRange</strong> kullanın. Range'i
+                                    (0..100) alıp 0 ile 90 derece arasına sıkıştırın.</p>
+                                <p>3. <strong>Surface.ByPatch</strong> ile dikdörtgenleri yüzeye dönüştürün.</p>
+                                <p>4. <strong>Surface.Thicken</strong> ile katlara derinlik verin.</p>
+                                <div
+                                    style="margin-top: 1rem; background: rgba(255,255,255,0.05); padding: 0.5rem; border-radius: 4px; font-weight: bold;">
+                                    🚀 Sonuç: Katlar yükseldikçe 90 dereceye kadar dönen etkileyici bir kule!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-48">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Alıştırma: Liste İşlemleri</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#00C1A9">Görev: Sayı Listesi Oluştur ve İşle</h3>
+                            <div style="font-size: 0.85rem; line-height: 1.6; margin-top: 1rem;">
+                                <p><strong>Adım 1: Liste Oluşturma</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li><strong>Number Range:</strong> 0'dan 20'ye kadar, adım 2 (0, 2, 4, 6...)</li>
+                                    <li><strong>Watch</strong> ile listeyi görüntüleyin</li>
+                                </ul>
+
+                                <p style="margin-top: 1rem;"><strong>Adım 2: Liste İşlemleri</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li><strong>List.Count:</strong> Kaç eleman var?</li>
+                                    <li><strong>List.GetItemAtIndex:</strong> 5. elemanı al (index: 4)</li>
+                                    <li><strong>List.Reverse:</strong> Listeyi ters çevir</li>
+                                </ul>
+
+                                <p style="margin-top: 1rem;"><strong>Adım 3: Filtreleme</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem; font-size: 0.8rem;">
+                                    <li>Operatör <strong>> 10</strong> ile karşılaştırma yapın</li>
+                                    <li><strong>List.FilterByBoolMask</strong> ile 10'dan büyükleri ayırın</li>
+                                    <li>Her iki listeyi de Watch ile görüntüleyin</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#3498db">Bonus: İç İçe Listeler</h3>
+                            <div style="font-size: 0.85rem; line-height: 1.6; margin-top: 1rem;">
+                                <p><strong>Adım 4: Çoklu Liste</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li>İki farklı <strong>Number Range</strong> oluşturun</li>
+                                    <li><strong>List.Create</strong> ile bunları birleştirin</li>
+                                    <li>Sonuç: İç içe liste [[0,2,4...], [1,3,5...]]</li>
+                                </ul>
+
+                                <p style="margin-top: 1rem;"><strong>Adım 5: Düzleştirme</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem; font-size: 0.8rem;">
+                                    <li><strong>List.Flatten:</strong> İç içe listeyi tek seviyeye indir</li>
+                                    <li>Amount: -1 (tüm seviyeleri düzleştir)</li>
+                                    <li>Watch ile farkı gözlemleyin</li>
+                                </ul>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(0, 193, 169, 0.1); border-left: 4px solid #00C1A9; padding: 0.8rem; border-radius: 4px;">
+                                <p style="font-size: 0.7rem;">🎯 <strong>Hedef:</strong> Liste işlemlerinin mantığını ve
+                                    veri
+                                    yapılarını anlamak!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-49">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Lacing (Veri Eşleştirme)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.3fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: white;">
+                            <img src="assets/uploaded_image_1768483193031.png" alt="Lacing Options"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#FFC107">Sağ Tık > Lacing</h3>
+                            <div style="font-size: 0.85rem; line-height: 1.6; margin-top: 1rem;">
+                                <p style="margin-bottom: 1rem;"><strong>Lacing Nedir?</strong></p>
+                                <p style="margin-bottom: 1rem;">Farklı uzunluktaki listelerin birbirleriyle nasıl
+                                    eşleştirileceğini belirler.</p>
+
+                                <p style="margin-bottom: 0.8rem;"><strong>Lacing Türleri:</strong></p>
+                                <ul style="margin-left: 1.2rem; font-size: 0.82rem; line-height: 1.8;">
+                                    <li><strong>Auto (Varsayılan):</strong> Dynamo otomatik karar verir</li>
+                                    <li><strong>Shortest:</strong> En kısa listeye göre eşleştirir, fazlalar atılır</li>
+                                    <li><strong>Longest:</strong> En uzun listeye göre, kısalar tekrar eder</li>
+                                    <li><strong>Cross Product:</strong> Tüm kombinasyonları oluşturur (Kartezyen çarpım)
+                                    </li>
+                                </ul>
+
+                                <p style="margin-top: 1rem; font-size: 0.75rem; opacity: 0.9;"><strong>Örnek:</strong>
+                                    Liste A:
+                                    [1,2,3], Liste B: [10,20]</p>
+                                <ul style="margin-left: 1.2rem; font-size: 0.7rem; margin-top: 0.3rem;">
+                                    <li>Shortest → 2 sonuç</li>
+                                    <li>Longest → 3 sonuç</li>
+                                    <li>Cross Product → 6 sonuç (3×2)</li>
+                                </ul>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.2rem; background: rgba(255, 193, 7, 0.1); border-left: 4px solid #FFC107; padding: 0.8rem; border-radius: 4px;">
+                                <p style="font-size: 0.7rem;">💡 <strong>İpucu:</strong> Cross Product, ızgara ve matris
+                                    oluşturmak için çok kullanışlıdır!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-50">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Code Block (DesignScript)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.2fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 1rem; background: rgba(0,0,0,0.3); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                            <img src="assets/uploaded_image_1768313735007.png" alt="Code Block Demo"
+                                style="width: 100%; border-radius: 4px;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#3498db">Metin Tabanlı Programlama</h3>
+                            <ol style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.6; font-size: 0.85rem;">
+                                <li>Boş bir alana <strong>çift tıklayarak</strong> oluşturun.</li>
+                                <li>Mantıksal ifadeler veya fonksiyonlar yazın.</li>
+                                <li><strong>Noktalı virgül (;)</strong> kullanımı zorunludur.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-51">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Düğüm Hizalama (Align Selection)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.3fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #1a1a1a;">
+                            <img src="assets/uploaded_image_1768468585894.png" alt="Align Selection Menu"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#FFC107">Edit > Align Selection</h3>
+                            <div style="font-size: 0.82rem; line-height: 1.6; margin-top: 1rem;">
+                                <p><strong>Yatay Hizalama:</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li><strong>X Average:</strong> Seçili düğümleri yatay eksende ortalar</li>
+                                    <li><strong>Left:</strong> En soldaki düğüme göre hizalar</li>
+                                    <li><strong>Right:</strong> En sağdaki düğüme göre hizalar</li>
+                                    <li><strong>X Distribute:</strong> Düğümleri yatayda eşit aralıklarla dağıtır</li>
+                                </ul>
+
+                                <p style="margin-top: 1.2rem;"><strong>Dikey Hizalama:</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li><strong>Y Average:</strong> Seçili düğümleri dikey eksende ortalar</li>
+                                    <li><strong>Top:</strong> En üstteki düğüme göre hizalar</li>
+                                    <li><strong>Bottom:</strong> En alttaki düğüme göre hizalar</li>
+                                    <li><strong>Y Distribute:</strong> Düğümleri dikeyde eşit aralıklarla dağıtır</li>
+                                </ul>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.2rem; background: rgba(255, 193, 7, 0.1); border-left: 4px solid #FFC107; padding: 0.8rem; border-radius: 4px;">
+                                <p style="font-size: 0.75rem;">💡 <strong>İpucu:</strong> Karmaşık grafiklerde düzeni
+                                    korumak için düzenli olarak Align kullanın. Profesyonel görünüm sağlar!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-52">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Gruplama ve İsimlendirme (Groups)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.4fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: white;">
+                            <img src="assets/uploaded_image_1768468929379.png" alt="Create Group and Rename"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#3498db">Düğümleri Organize Etme</h3>
+                            <div style="font-size: 0.85rem; line-height: 1.6; margin-top: 1rem;">
+                                <p><strong>Grup Oluşturma (Ctrl + G):</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li>İlgili düğümleri seçin</li>
+                                    <li>Sağ tık > Groups > <strong>Create Group</strong></li>
+                                    <li>Veya kısayol: <strong>Ctrl + G</strong></li>
+                                </ul>
+
+                                <p style="margin-top: 1.2rem;"><strong>Grup İsimlendirme:</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li>Grup başlığına çift tıklayın</li>
+                                    <li>Açıklayıcı bir isim girin (örn: "Geometri Oluşturma", "Veri Filtreleme")
+                                    </li>
+                                    <li>Enter ile onaylayın</li>
+                                </ul>
+
+                                <p style="margin-top: 1.2rem;"><strong>Diğer Seçenekler:</strong></p>
+                                <ul style="margin-left: 1.2rem; margin-top: 0.5rem;">
+                                    <li><strong>Remove from Group:</strong> Düğümü gruptan çıkar</li>
+                                    <li><strong>Add Node to Group:</strong> Mevcut gruba düğüm ekle</li>
+                                </ul>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.2rem; background: rgba(52, 152, 219, 0.1); border-left: 4px solid #3498db; padding: 0.8rem; border-radius: 4px;">
+                                <p style="font-size: 0.75rem;">💡 <strong>Best Practice:</strong> Büyük
+                                    grafiklerde mantıksal bölümleri gruplandırın. Kodunuz daha okunabilir olur!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-53">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Dynamo Standard: Renk Kodlama</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: white;">
+                            <img src="assets/uploaded_image_1768469467709.png" alt="Dynamo Standard Color Coding"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:var(--accent-color)">White arkitekter Standardı</h3>
+                            <div style="font-size: 0.8rem; line-height: 1.5; margin-top: 1rem;">
+                                <p style="margin-bottom: 1rem;"><strong>USER INTERFACE (Kullanıcı Arayüzü):</strong></p>
+                                <ul style="margin-left: 1rem; margin-bottom: 1rem;">
+                                    <li><span
+                                            style="background: #9B59B6; color: white; padding: 2px 8px; border-radius: 3px; font-weight: bold;">MOR
+                                            (INPUT)</span> - Revit'ten gelen geometri ve kısıtlar</li>
+                                    <li><span
+                                            style="background: #27AE60; color: white; padding: 2px 8px; border-radius: 3px; font-weight: bold;">YEŞİL
+                                            (CONTROL)</span> - Slider'lar ve sayısal kontroller</li>
+                                </ul>
+
+                                <p style="margin-bottom: 1rem;"><strong>BACK-END (Arka Plan):</strong></p>
+                                <ul style="margin-left: 1rem; margin-bottom: 1rem;">
+                                    <li><span
+                                            style="background: #95A5A6; color: white; padding: 2px 8px; border-radius: 3px; font-weight: bold;">GRİ
+                                            (DESIGN)</span> - Fonksiyonel bloklar (ileri kullanıcılar için)</li>
+                                </ul>
+
+                                <p style="margin-bottom: 1rem;"><strong>ÖZEL GRUPLAR:</strong></p>
+                                <ul style="margin-left: 1rem; font-size: 0.75rem;">
+                                    <li><span
+                                            style="background: #E67E22; color: white; padding: 2px 8px; border-radius: 3px; font-weight: bold;">TURUNCU
+                                            (TO REVIT)</span> - Revit'e veri gönderme</li>
+                                    <li><span
+                                            style="background: #3498DB; color: white; padding: 2px 8px; border-radius: 3px; font-weight: bold;">MAVİ
+                                            (MONITOR)</span> - Watch düğümleri ve veri takibi</li>
+                                    <li><span
+                                            style="background: #E91E63; color: white; padding: 2px 8px; border-radius: 3px; font-weight: bold;">PEMBE
+                                            (ANNOTATION)</span> - Açıklama ve notlar</li>
+                                </ul>
+                            </div>
+
+                            <div
+                                style="margin-top: 1rem; background: rgba(52, 152, 219, 0.1); border-left: 4px solid #3498db; padding: 0.8rem; border-radius: 4px;">
+                                <p style="font-size: 0.7rem;">💡 <strong>Best Practice:</strong> Bu renk sistemi, ekip
+                                    çalışmasında kodun okunabilirliğini ve yeniden kullanılabilirliğini artırır!</p>
+                            </div>
+
+                            <div
+                                style="margin-top: 1rem; background: rgba(0, 174, 111, 0.1); border-left: 4px solid #00AE6F; padding: 0.8rem; border-radius: 4px;">
+                                <p style="font-size: 0.7rem;">📥 <strong>Kaynak:</strong> <a
+                                        href="https://dynamobim.org/dynamo-graphic-standards-at-white-arkitekter-ab/"
+                                        target="_blank" style="color: #00AE6F; text-decoration: underline;">White
+                                        arkitekter Dynamo Standard</a></p>
+                                <p style="font-size: 0.65rem; margin-top: 0.3rem; opacity: 0.8;">Template (.dyf)
+                                    dosyasını bu linkten indirebilirsiniz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-54">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Hata ve Uyarılar (Warnings)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.2fr 1fr;">
+                        <div class="tech-card" style="padding: 0; overflow: hidden;">
+                            <img src="assets/ui_error_datatype.png" alt="Error Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left;">
+                            <h3 style="color:#FFC107">Görsel Bildirimler</h3>
+                            <p><strong>Sarı Düğüm:</strong> Uyarı. Baloncuğa tıklayarak detaylı mesajı
+                                okuyabilirsiniz.
+                            </p>
+                            <p><strong>Kırmızı Düğüm:</strong> Kritik hata. İşlem durdurulmuştur.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-55">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Hataları Yönetme (Debugging)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381018504.png" alt="Debugging Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.8rem;">
+                            <h3 style="color:#FFC107">Sorunu Anlama ve Çözme</h3>
+                            <div style="margin-top: 1rem; display: grid; gap: 1rem;">
+                                <p><strong>1. Tooltip'i Okuyun:</strong> Sarı ikona tıklayarak hatayı
+                                    genişletin. (Örn:
+                                    "Null" değeri "Double" tipine dönüştürülemedi.)</p>
+                                <p><strong>2. Watch Düğümü:</strong> Giriş verisini kontrol etmek için Watch
+                                    düğümü
+                                    kullanın.</p>
+                                <p><strong>3. Kaynağa İz Sürün:</strong> Üst akıştaki (upstream) düğümleri
+                                    inceleyin.
+                                    (Örn: Sayı girilmesi gereken yere metin mi girildi?)</p>
+                            </div>
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(255,193,7,0.1); border-left: 4px solid #FFC107; padding: 0.8rem;">
+                                💡 İpucu: Çoğu hata yanlış veri tipi veya eksik (Null) veriden kaynaklanır.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-56">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Düğüm Dondurma (Freezing Nodes)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card" style="padding: 1rem; background: white; border-radius: 8px;">
+                            <img src="assets/uploaded_image_1768381066110.png" alt="Freeze Node Example"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:#3498db">Hesaplamayı Askıya Alma</h3>
+                            <p>Bazen belirli düğümlerin çalışmasını durdurmak isteyebilirsiniz. Bunun için
+                                düğüme sağ
+                                tıklayıp <strong>Freeze</strong> seçeneğini kullanabilirsiniz.</p>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(52, 152, 219, 0.1); border-left: 4px solid #3498db; padding: 1rem;">
+                                <p>⚠️ <strong>Önemli Kural:</strong></p>
+                                <p style="margin-top: 0.5rem;">Bir düğümü dondurmak, ona bağlı olan tüm
+                                    <strong>alt akış
+                                        (downstream)</strong> düğümlerini de otomatik olarak dondurur. Yani
+                                    çıktıya
+                                    bağımlı olan her şey askıya alınır.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-57">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Aktif Doküman Kontrolü (Active Document)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                            <img src="assets/uploaded_image_1768390978279.png" alt="Active Document Warning"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:#e74c3c">Hangi Projeye Bağlısınız?</h3>
+                            <p>Dynamo, her zaman içinden başlatıldığı <strong>Revit dokümanına</strong> sadıktır.</p>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(231, 76, 60, 0.1); border-left: 4px solid #e74c3c; padding: 1rem; border-radius: 4px;">
+                                <p style="font-weight: 600; color: #e74c3c;">⚠️ Uyarı:</p>
+                                <p style="margin-top: 0.5rem;">"Dynamo is not pointing at the current document."</p>
+                            </div>
+
+                            <ul style="margin-top: 1.5rem; line-height: 1.6;">
+                                <li><strong>Neden Olur?</strong> Dynamo açıkken Revit'te başka bir proje sekmesine
+                                    geçerseniz bu uyarıyı alırsınız.</li>
+                                <li><strong>Sonuç:</strong> Düğümler "Null" değer döndürebilir veya işlemi yanlış
+                                    projede yapmaya çalışabilir.</li>
+                                <li><strong>Çözüm:</strong> Ya orijinal projeye geri dönmeli ya da Dynamo'yu aktif proje
+                                    üzerinden tekrar kontrol etmelisiniz.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-58">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Görüntü Olarak Dışa Aktar (Export as Image)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #222;">
+                            <img src="assets/uploaded_image_1768393112244.png" alt="Export as Image UI"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:var(--accent-color)">Çalışmanızın Görüntüsünü Alın</h3>
+                            <p>Oluşturduğunuz algoritmayı veya 3D önizlemeyi yüksek çözünürlüklü bir görsel olarak
+                                kaydetmek için kullanılır.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>1. Workspace:</strong> Tüm düğüm ağınızın (Canvas) görüntüsünü alır. Sunumlar
+                                    ve dokümantasyon için en ideal yöntemdir.</p>
+                                <p style="margin-top: 1rem;"><strong>2. Background 3D Preview:</strong> Arkadaki 3D
+                                    geometri önizlemesinin görüntüsünü alır.</p>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(0, 174, 239, 0.1); border-left: 4px solid var(--accent-color); padding: 1rem; border-radius: 4px;">
+                                <p>💡 <strong>İpucu:</strong> Ekran görüntüsü (screenshot) almak yerine bu aracı
+                                    kullanmak, çok büyük grafikleri bile tek bir net görselde birleştirmenizi sağlar.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-59">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Arkaplan Önizlemeleri (Background Previews)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #222;">
+                            <img src="assets/uploaded_image_1768393201983.png" alt="Background Previews UI"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:#00AE6F">Görsel Kontrol ve Performans</h3>
+                            <p>Dynamo arkasındaki 3D dünyanın ve Revit içindeki canlı önizlemenin yönetimini sağlar.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>1. Background Preview:</strong> Dynamo'nun kendi 3D çalışma alanı
+                                    önizlemesidir.</p>
+                                <p style="margin-top: 1rem;"><strong>2. Revit Background Preview:</strong> Düğümlerin
+                                    oluşturduğu geometrinin doğrudan Revit içerisinde (mavi gölge olarak) görünmesini
+                                    sağlar.</p>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(255, 193, 7, 0.1); border-left: 4px solid #FFC107; padding: 1rem; border-radius: 4px;">
+                                <p>💻 <strong>Donanım Notu:</strong> Eğer ekran kartınız (GPU) yeterince güçlüyse bu
+                                    önizlemeler açık kalabilir. Performans kaybı yaşıyorsanız buradan kapatabilirsiniz.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-60">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Render Hassasiyeti (Render Precision)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #222;">
+                            <img src="assets/uploaded_image_1768394562911.png" alt="Render Precision Settings"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:#00C1A9">Görsel Kalite ve Performans</h3>
+                            <p>Arkaplan (Background 3D) önizlemesindeki geometrilerin ne kadar pürüzsüz görüneceğini
+                                belirler.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>Hassasiyet Ayarı:</strong></p>
+                                <ul
+                                    style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.6; font-size: 0.85rem;">
+                                    <li><strong>Low (Düşük):</strong> Geometriler daha köşeli görünür ancak program
+                                        performansı artar.</li>
+                                    <li><strong>High (Yüksek):</strong> Eğriler ve yüzeyler daha pürüzsüz görünür, ancak
+                                        karmaşık modellerde bilgisayarı yorabilir.</li>
+                                </ul>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(0, 193, 169, 0.1); border-left: 4px solid #00C1A9; padding: 1rem; border-radius: 4px;">
+                                <p>💡 <strong>İpucu:</strong> Eğer ekran kartınız zorlanıyorsa veya görüntüde takılmalar
+                                    oluyorsa bu ayarı "Low" seviyesine çekerek çalışma akışınızı hızlandırabilirsiniz.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-61">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Geometri Ölçeklendirme (Scaling)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #222;">
+                            <img src="assets/uploaded_image_1768394469353.png" alt="Geometry Scaling Preferences"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:#FFC107">Hassasiyet ve Çalışma Aralığı</h3>
+                            <p>Dynamo'nun geometrik hesaplamaları hangi birim aralığında yapacağını belirlemek için
+                                kullanılır.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>1. Çalışma Aralıkları:</strong></p>
+                                <ul
+                                    style="margin-left: 1.2rem; margin-top: 0.5rem; line-height: 1.6; font-size: 0.85rem;">
+                                    <li><strong>Small:</strong> 0.000001 → 100 birim</li>
+                                    <li><strong>Medium (Varsayılan):</strong> 0.0001 → 10.000 birim</li>
+                                    <li><strong>Large:</strong> 0.01 → 1.000.000 birim</li>
+                                    <li><strong>Extra Large:</strong> 1.0 → 100.000.000 birim</li>
+                                </ul>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(255, 193, 7, 0.1); border-left: 4px solid #FFC107; padding: 1rem; border-radius: 4px;">
+                                <p>💡 <strong>Neden Önemli?</strong> Yanlış ölçek seçimi, geometrinin render
+                                    edilmemesine veya "precision" (hassasiyet) hatalarına yol açabilir. Projenizin
+                                    büyüklüğüne göre (mm, m veya km) bu ayarı değiştirmelisiniz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-62">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Paket Yönetimi (Package Manager)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div class="tech-card"
+                                style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                                <img src="assets/uploaded_image_0_1768393592060.png" alt="Package Manager Menu"
+                                    style="width: 100%; display: block;">
+                            </div>
+                            <div class="tech-card"
+                                style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                                <img src="assets/uploaded_image_2_1768393592060.png" alt="Package Manager Filters"
+                                    style="width: 100%; display: block;">
+                            </div>
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.85rem;">
+                            <h3 style="color:var(--accent-color)">Dış Kütüphaneler ve Özel Düğümler</h3>
+                            <p>Dynamo kütüphanesinde (Library) varsayılan olarak bulunmayan, diğer kullanıcılar
+                                tarafından geliştirilmiş düğüm paketlerini eklemek için kullanılır.</p>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(0, 174, 239, 0.1); border-radius: 8px; padding: 1rem;">
+                                <img src="assets/uploaded_image_1_1768393592060.png" alt="Package Manager Search"
+                                    style="width: 100%; border-radius: 4px; margin-bottom: 1rem;">
+                                <p><strong>Search for Packages:</strong> Binlerce ücretsiz paket içinden ihtiyacınız
+                                    olanı aratıp "Install" diyerek kütüphanenize ekleyebilirsiniz.</p>
+                            </div>
+
+                            <div style="margin-top: 1.5rem; line-height: 1.5;">
+                                <p>✅ <strong>Neden Kullanılır?</strong> Karmaşık geometri işlemleri, veri yönetimi veya
+                                    Revit otomasyonu için hazır "Custom Node" setlerine ulaşmanızı sağlar.</p>
+                                <p style="margin-top: 0.5rem;">⚠️ <strong>Dikkat:</strong> Paketlerin Dynamo ve Revit
+                                    sürümünüzle uyumlu olduğundan emin olun (Image 2'deki filtreleri kullanabilirsiniz).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-63">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Yüklü Paketler (Installed Packages)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #222;">
+                            <img src="assets/uploaded_image_1768393844563.png" alt="Installed Packages UI"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:#3498db">Yönetim ve Detaylar</h3>
+                            <p>Bilgisayarınızda halihazırda yüklü olan paketleri görüntülediğiniz ve yönettiğiniz
+                                alandır.</p>
+
+                            <div style="margin-top: 1.5rem;">
+                                <p><strong>1. Liste Görünümü:</strong> Yüklü olan paketlerin isimlerini, versiyonlarını
+                                    ve mevcut durumlarını (Loaded) görebilirsiniz.</p>
+                                <p style="margin-top: 1rem;"><strong>2. Paket İçeriği:</strong> Bir paketin üzerine
+                                    tıkladığınızda içeriğindeki düğüm kütüphanelerini (Node Libraries) ve ek dosyaları
+                                    (Additional Files) inceleyebilirsiniz.</p>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.5rem; background: rgba(52, 152, 219, 0.1); border-left: 4px solid #3498db; padding: 1rem; border-radius: 4px;">
+                                <p>💡 <strong>Önemli:</strong> "Loaded" etiketi, paketin Dynamo tarafından başarıyla
+                                    okunduğunu ve kütüphanenizde kullanıma hazır olduğunu belirtir.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-64">
+                <div class="content technical-slide">
+                    <h2 class="section-title">Paket Dosya Konumları (Package Settings)</h2>
+                    <div class="tech-grid" style="grid-template-columns: 1.5fr 1fr; gap: 2rem;">
+                        <div class="tech-card"
+                            style="padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #222;">
+                            <img src="assets/uploaded_image_1768394753341.png" alt="Package Settings Path Management"
+                                style="width: 100%; display: block;">
+                        </div>
+                        <div class="tech-card" style="text-align: left; font-size: 0.9rem;">
+                            <h3 style="color:#3498db">Dosya Yolları Yönetimi</h3>
+                            <p>Dynamo'nun harici paketleri ve özel düğümleri (Custom Nodes) nereden okuyacağını kontrol
+                                eder.</p>
+
+                            <div style="margin-top: 1.2rem;">
+                                <p><strong>1. Download Path:</strong> Yeni indirilen paketlerin bilgisayarınızda
+                                    depolanacağı varsayılan klasör yoludur.</p>
+                                <p style="margin-top: 0.8rem;"><strong>2. Search Paths:</strong> Dynamo'nun
+                                    kütüphaneleri taradığı listesidir. <strong>Add Path</strong> ile bir sunucu yolu
+                                    ekleyerek, ofis içi ortak kütüphaneleri tüm kullanıcılara tanımlayabilirsiniz.</p>
+                                <p style="margin-top: 0.8rem;"><strong>3. Öncelik (Arrows):</strong> Yukarı/aşağı oklar
+                                    ile klasör sırasını değiştirmek, aynı isimli düğümlerde hangi klasörün öncelikli
+                                    yükleneceğini belirler.</p>
+                            </div>
+
+                            <div
+                                style="margin-top: 1.2rem; background: rgba(52, 152, 219, 0.1); border-left: 4px solid #3498db; padding: 0.8rem; border-radius: 4px;">
+                                <p>💡 <strong>İpucu:</strong> Eğer yüklediğiniz bir paket kütüphanede görünmüyorsa,
+                                    klasör yolunun bu listede doğru tanımlandığından emin olun.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="slide" id="slide-65">
+                <div class="content technical-slide">
+                    <h2 class="section-title">İlk Adım (Uygulama)</h2>
+                    <div class="tech-card" style="padding: 0; border: 2px dashed var(--accent-color);">
+                        <img src="assets/uploaded_image_1768302449119.png" alt="App"
+                            style="width: 100%; display: block;">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn prev" id="prevBtn">←</button>
+            <div class="slide-number" id="slideNumber">1 / 65</div>
+            <button class="control-btn next" id="nextBtn">→</button>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+
+        <div class="ui-elements">
+            <button class="back-to-menu" id="menuBtn">☰ İÇERİĞE DÖN</button>
+            <button class="admin-btn" id="openAdminBtn" title="Slayt Yöneticisi">⚙️</button>
+        </div>
+    </div>
+
+    <div class="bg-decoration">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <!-- Admin Panel / Slide Manager Modal -->
+    <div class="admin-overlay" id="adminOverlay">
+        <div class="admin-modal">
+            <div class="admin-header">
+                <h2>Slayt Yöneticisi</h2>
+                <button class="close-admin" id="closeAdminBtn">&times;</button>
+            </div>
+            <p class="admin-hint">Slaytların yerini değiştirmek için sürükleyip bırakın. Sıralama bittiğinde
+                "Sıralamayı
+                Uygula" butonuna basın.</p>
+            <div class="slide-list" id="slideList">
+                <!-- Data will be populated by JS -->
+            </div>
+            <div class="admin-actions">
+                <button class="action-btn apply" id="applyOrderBtn">Sıralamayı Uygula</button>
+                <button class="action-btn copy" id="copyCodeBtn">Yeni Kodu Kopyala</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
